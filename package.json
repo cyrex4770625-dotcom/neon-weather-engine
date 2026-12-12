@@ -1,0 +1,16 @@
+{
+  "name": "neon-weather-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hourly ICON-EU and ECMWF comparisons for Türkiye and custom coordinates",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node example.mjs"
+  }
+}
